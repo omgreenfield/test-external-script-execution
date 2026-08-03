@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>test-external-script-execution</title>
+    <style>
+      body { font: 16px/1.5 system-ui, sans-serif; max-width: 44rem; margin: 3rem auto; padding: 0 1rem; }
+      code { background: #f2f2f2; padding: 0.1em 0.3em; border-radius: 3px; }
+    </style>
+  </head>
+  <body>
+    <h1>test-external-script-execution</h1>
+    <p>
+      Benign security-testing fixture. The payload is
+      <code>x.js</code>. Loading it proves an external
+      <code>&lt;script src&gt;</code> executed. It exfiltrates nothing. See
+      <a href="./README.md">README</a>.
+    </p>
+    <p>Self-test (this page loads x.js on itself):</p>
+    <script src="./x.js"></script>
+  </body>
+</html>
